@@ -1,0 +1,2046 @@
+{
+  "source": "fixtures/demo_logs.ndjson",
+  "records_scanned": 4,
+  "metadata": {
+    "mode": "file",
+    "validation_summary": {
+      "families": {
+        "generic": 12
+      },
+      "provider_checks_run": 0,
+      "likely_live_findings": 0
+    },
+    "timeline_summary": {
+      "repeated_entity_groups": 5,
+      "repeated_entity_hits": 10,
+      "clusters": {
+        "entity_detection|EMAIL_ADDRESS|e653831dac5f|mailer|fixtures/demo_logs.ndjson": {
+          "first_seen": "2026-03-18T10:00:00Z",
+          "last_seen": "2026-03-18T10:00:00Z",
+          "seen_count": 1,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:1"
+          ],
+          "spread_assets": [
+            "mailer"
+          ],
+          "repeated_hashes": [
+            "e653831dac5f"
+          ]
+        },
+        "entity_detection|PERSON|24634b826f71|kyc|fixtures/demo_logs.ndjson": {
+          "first_seen": "2026-03-18T10:01:00Z",
+          "last_seen": "2026-03-18T10:01:00Z",
+          "seen_count": 1,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "spread_assets": [
+            "kyc"
+          ],
+          "repeated_hashes": [
+            "24634b826f71"
+          ]
+        },
+        "entity_detection|US_SSN|96e2e47419fb|kyc|fixtures/demo_logs.ndjson": {
+          "first_seen": "2026-03-18T10:01:00Z",
+          "last_seen": "2026-03-18T10:01:00Z",
+          "seen_count": 1,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "spread_assets": [
+            "kyc"
+          ],
+          "repeated_hashes": [
+            "96e2e47419fb"
+          ]
+        },
+        "entity_detection|DATE_OF_BIRTH|332adcf2c029|kyc|fixtures/demo_logs.ndjson": {
+          "first_seen": "2026-03-18T10:01:00Z",
+          "last_seen": "2026-03-18T10:01:00Z",
+          "seen_count": 1,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "spread_assets": [
+            "kyc"
+          ],
+          "repeated_hashes": [
+            "332adcf2c029"
+          ]
+        },
+        "identity_bundle|PERSON,US_SSN|24634b826f71,96e2e47419fb|kyc|fixtures/demo_logs.ndjson": {
+          "first_seen": "2026-03-18T10:01:00Z",
+          "last_seen": "2026-03-18T10:01:00Z",
+          "seen_count": 1,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "spread_assets": [
+            "kyc"
+          ],
+          "repeated_hashes": [
+            "24634b826f71",
+            "96e2e47419fb"
+          ]
+        },
+        "entity_detection|IBAN_CODE|b0a3d7a59cfb|payments|fixtures/demo_logs.ndjson": {
+          "first_seen": "2026-03-18T10:02:00Z",
+          "last_seen": "2026-03-18T10:02:00Z",
+          "seen_count": 1,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:3"
+          ],
+          "spread_assets": [
+            "payments"
+          ],
+          "repeated_hashes": [
+            "b0a3d7a59cfb"
+          ]
+        },
+        "masking_failure|IBAN_CODE|b0a3d7a59cfb|payments|fixtures/demo_logs.ndjson": {
+          "first_seen": "2026-03-18T10:02:00Z",
+          "last_seen": "2026-03-18T10:02:00Z",
+          "seen_count": 1,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:3"
+          ],
+          "spread_assets": [
+            "payments"
+          ],
+          "repeated_hashes": [
+            "b0a3d7a59cfb"
+          ]
+        },
+        "entity_detection|API_KEY|3df06cc1eca3|api|fixtures/demo_logs.ndjson": {
+          "first_seen": "2026-03-18T10:03:00Z",
+          "last_seen": "2026-03-18T10:03:00Z",
+          "seen_count": 1,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:4"
+          ],
+          "spread_assets": [
+            "api"
+          ],
+          "repeated_hashes": [
+            "3df06cc1eca3"
+          ]
+        },
+        "entity_detection|EMAIL_ADDRESS|3eeac6be194b|api|fixtures/demo_logs.ndjson": {
+          "first_seen": "2026-03-18T10:03:00Z",
+          "last_seen": "2026-03-18T10:03:00Z",
+          "seen_count": 1,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:4"
+          ],
+          "spread_assets": [
+            "api"
+          ],
+          "repeated_hashes": [
+            "3eeac6be194b"
+          ]
+        },
+        "secret_pii_overlap|API_KEY,EMAIL_ADDRESS|3df06cc1eca3,3eeac6be194b|api|fixtures/demo_logs.ndjson": {
+          "first_seen": "2026-03-18T10:03:00Z",
+          "last_seen": "2026-03-18T10:03:00Z",
+          "seen_count": 1,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:4"
+          ],
+          "spread_assets": [
+            "api"
+          ],
+          "repeated_hashes": [
+            "3df06cc1eca3",
+            "3eeac6be194b"
+          ]
+        }
+      }
+    },
+    "cluster_summary": {
+      "total_clusters": 10,
+      "clusters": [
+        {
+          "cluster_id": "entity_detection|US_SSN|96e2e47419fb|kyc|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P2",
+          "severity": "critical",
+          "member_finding_ids": [
+            "cafee46844510770:US_SSN:92"
+          ],
+          "entity_hashes": [
+            "96e2e47419fb"
+          ],
+          "assets": [
+            "kyc"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:01:00Z",
+            "last_seen": "2026-03-18T10:01:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:2"
+            ],
+            "spread_assets": [
+              "kyc"
+            ],
+            "repeated_hashes": [
+              "96e2e47419fb"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "US_SSN",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        },
+        {
+          "cluster_id": "identity_bundle|PERSON,US_SSN|24634b826f71,96e2e47419fb|kyc|fixtures/demo_logs.ndjson",
+          "title": "Identity Bundle",
+          "priority": "P2",
+          "severity": "critical",
+          "member_finding_ids": [
+            "cafee46844510770:identity-bundle"
+          ],
+          "entity_hashes": [
+            "24634b826f71",
+            "96e2e47419fb"
+          ],
+          "assets": [
+            "kyc"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:01:00Z",
+            "last_seen": "2026-03-18T10:01:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:2"
+            ],
+            "spread_assets": [
+              "kyc"
+            ],
+            "repeated_hashes": [
+              "24634b826f71",
+              "96e2e47419fb"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "PERSON",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": [
+                "US_SSN"
+              ]
+            },
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "US_SSN",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": [
+                "PERSON"
+              ]
+            }
+          ],
+          "finding_type": "identity_bundle",
+          "seen_count": 1
+        },
+        {
+          "cluster_id": "masking_failure|IBAN_CODE|b0a3d7a59cfb|payments|fixtures/demo_logs.ndjson",
+          "title": "Masking Failure",
+          "priority": "P2",
+          "severity": "critical",
+          "member_finding_ids": [
+            "9664bc05436d5990:masking:IBAN_CODE:3000"
+          ],
+          "entity_hashes": [
+            "b0a3d7a59cfb"
+          ],
+          "assets": [
+            "payments"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:3"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:02:00Z",
+            "last_seen": "2026-03-18T10:02:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:3"
+            ],
+            "spread_assets": [
+              "payments"
+            ],
+            "repeated_hashes": [
+              "b0a3d7a59cfb"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "IBAN_CODE",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "masking_failure",
+          "seen_count": 1
+        },
+        {
+          "cluster_id": "secret_pii_overlap|API_KEY,EMAIL_ADDRESS|3df06cc1eca3,3eeac6be194b|api|fixtures/demo_logs.ndjson",
+          "title": "Secret Pii Overlap",
+          "priority": "P2",
+          "severity": "critical",
+          "member_finding_ids": [
+            "41b8d00f170f2d73:secret-pii"
+          ],
+          "entity_hashes": [
+            "3df06cc1eca3",
+            "3eeac6be194b"
+          ],
+          "assets": [
+            "api"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:4"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:03:00Z",
+            "last_seen": "2026-03-18T10:03:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:4"
+            ],
+            "spread_assets": [
+              "api"
+            ],
+            "repeated_hashes": [
+              "3df06cc1eca3",
+              "3eeac6be194b"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "API_KEY",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": [
+                "EMAIL_ADDRESS"
+              ]
+            },
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "EMAIL_ADDRESS",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": [
+                "API_KEY"
+              ]
+            }
+          ],
+          "finding_type": "secret_pii_overlap",
+          "seen_count": 1
+        },
+        {
+          "cluster_id": "entity_detection|API_KEY|3df06cc1eca3|api|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P2",
+          "severity": "low",
+          "member_finding_ids": [
+            "41b8d00f170f2d73:API_KEY:41"
+          ],
+          "entity_hashes": [
+            "3df06cc1eca3"
+          ],
+          "assets": [
+            "api"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:4"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:03:00Z",
+            "last_seen": "2026-03-18T10:03:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:4"
+            ],
+            "spread_assets": [
+              "api"
+            ],
+            "repeated_hashes": [
+              "3df06cc1eca3"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "API_KEY",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        },
+        {
+          "cluster_id": "entity_detection|EMAIL_ADDRESS|e653831dac5f|mailer|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P4",
+          "severity": "medium",
+          "member_finding_ids": [
+            "9f196acba3fdcfac:EMAIL_ADDRESS:52"
+          ],
+          "entity_hashes": [
+            "e653831dac5f"
+          ],
+          "assets": [
+            "mailer"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:1"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:00:00Z",
+            "last_seen": "2026-03-18T10:00:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:1"
+            ],
+            "spread_assets": [
+              "mailer"
+            ],
+            "repeated_hashes": [
+              "e653831dac5f"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "EMAIL_ADDRESS",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        },
+        {
+          "cluster_id": "entity_detection|PERSON|24634b826f71|kyc|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P4",
+          "severity": "medium",
+          "member_finding_ids": [
+            "cafee46844510770:PERSON:72"
+          ],
+          "entity_hashes": [
+            "24634b826f71"
+          ],
+          "assets": [
+            "kyc"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:01:00Z",
+            "last_seen": "2026-03-18T10:01:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:2"
+            ],
+            "spread_assets": [
+              "kyc"
+            ],
+            "repeated_hashes": [
+              "24634b826f71"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "PERSON",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        },
+        {
+          "cluster_id": "entity_detection|DATE_OF_BIRTH|332adcf2c029|kyc|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P4",
+          "severity": "medium",
+          "member_finding_ids": [
+            "cafee46844510770:DATE_OF_BIRTH:110"
+          ],
+          "entity_hashes": [
+            "332adcf2c029"
+          ],
+          "assets": [
+            "kyc"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:01:00Z",
+            "last_seen": "2026-03-18T10:01:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:2"
+            ],
+            "spread_assets": [
+              "kyc"
+            ],
+            "repeated_hashes": [
+              "332adcf2c029"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "invalid_or_rejected",
+              "provider_family": "generic",
+              "entity_type": "DATE_OF_BIRTH",
+              "evidence": [
+                "The value did not match the expected provider-specific format."
+              ],
+              "confidence": "high",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        },
+        {
+          "cluster_id": "entity_detection|IBAN_CODE|b0a3d7a59cfb|payments|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P4",
+          "severity": "medium",
+          "member_finding_ids": [
+            "9664bc05436d5990:IBAN_CODE:58"
+          ],
+          "entity_hashes": [
+            "b0a3d7a59cfb"
+          ],
+          "assets": [
+            "payments"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:3"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:02:00Z",
+            "last_seen": "2026-03-18T10:02:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:3"
+            ],
+            "spread_assets": [
+              "payments"
+            ],
+            "repeated_hashes": [
+              "b0a3d7a59cfb"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "IBAN_CODE",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        },
+        {
+          "cluster_id": "entity_detection|EMAIL_ADDRESS|3eeac6be194b|api|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P4",
+          "severity": "medium",
+          "member_finding_ids": [
+            "41b8d00f170f2d73:EMAIL_ADDRESS:83"
+          ],
+          "entity_hashes": [
+            "3eeac6be194b"
+          ],
+          "assets": [
+            "api"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:4"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:03:00Z",
+            "last_seen": "2026-03-18T10:03:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:4"
+            ],
+            "spread_assets": [
+              "api"
+            ],
+            "repeated_hashes": [
+              "3eeac6be194b"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "EMAIL_ADDRESS",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        }
+      ]
+    }
+  },
+  "severity_counts": {
+    "critical": 4,
+    "high": 0,
+    "medium": 5,
+    "low": 1
+  },
+  "findings": [
+    {
+      "id": "9f196acba3fdcfac:EMAIL_ADDRESS:52",
+      "record_id": "9f196acba3fdcfac",
+      "type": "entity_detection",
+      "severity": "medium",
+      "source": "fixtures/demo_logs.ndjson:1",
+      "safe_summary": "EMAIL_ADDRESS detected in fixtures/demo_logs.ndjson:1.",
+      "context": {
+        "entity_type": "EMAIL_ADDRESS",
+        "record_timestamp": "2026-03-18T10:00:00Z",
+        "policy_tags": [],
+        "risk_reasons": [],
+        "remediation": [
+          "Remove the secret from logs and add or fix masking/redaction controls."
+        ],
+        "blast_radius": "application",
+        "exploitability_priority": "P4",
+        "exploitability_score": 48,
+        "triage_bucket": "review",
+        "asset": {
+          "service": "mailer",
+          "source": "fixtures/demo_logs.ndjson:1",
+          "asset_key": "mailer|fixtures/demo_logs.ndjson",
+          "asset_summary": "mailer"
+        },
+        "asset_key": "mailer|fixtures/demo_logs.ndjson",
+        "asset_summary": "mailer",
+        "validation": [
+          {
+            "classification": "syntactically_valid",
+            "provider_family": "generic",
+            "entity_type": "EMAIL_ADDRESS",
+            "evidence": [
+              "The value matched the expected provider-specific format."
+            ],
+            "confidence": "medium",
+            "provider_check_run": false,
+            "supporting_entity_types": []
+          }
+        ],
+        "timeline": {
+          "first_seen": "2026-03-18T10:00:00Z",
+          "last_seen": "2026-03-18T10:00:00Z",
+          "seen_count": 1,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:1"
+          ],
+          "spread_assets": [
+            "mailer"
+          ],
+          "repeated_hashes": [
+            "e653831dac5f"
+          ]
+        },
+        "cluster_id": "entity_detection|EMAIL_ADDRESS|e653831dac5f|mailer|fixtures/demo_logs.ndjson",
+        "cluster": {
+          "cluster_id": "entity_detection|EMAIL_ADDRESS|e653831dac5f|mailer|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P4",
+          "severity": "medium",
+          "member_finding_ids": [
+            "9f196acba3fdcfac:EMAIL_ADDRESS:52"
+          ],
+          "entity_hashes": [
+            "e653831dac5f"
+          ],
+          "assets": [
+            "mailer"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:1"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:00:00Z",
+            "last_seen": "2026-03-18T10:00:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:1"
+            ],
+            "spread_assets": [
+              "mailer"
+            ],
+            "repeated_hashes": [
+              "e653831dac5f"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "EMAIL_ADDRESS",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        }
+      },
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 52,
+          "end": 70,
+          "score": 0.75,
+          "value_hash": "e653831dac5f6306fdbdd533d002704243a7c14e01b47ff4b2f4bdbe80a6b4be",
+          "masked_preview": " message=user_email=****************st request_id=req-1 | ",
+          "field_name": null,
+          "detection_source": "regex",
+          "is_masked": false,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cafee46844510770:PERSON:72",
+      "record_id": "cafee46844510770",
+      "type": "entity_detection",
+      "severity": "medium",
+      "source": "fixtures/demo_logs.ndjson:2",
+      "safe_summary": "PERSON detected in fixtures/demo_logs.ndjson:2.",
+      "context": {
+        "entity_type": "PERSON",
+        "record_timestamp": "2026-03-18T10:01:00Z",
+        "policy_tags": [],
+        "risk_reasons": [],
+        "remediation": [
+          "Remove the secret from logs and add or fix masking/redaction controls."
+        ],
+        "blast_radius": "application",
+        "exploitability_priority": "P4",
+        "exploitability_score": 48,
+        "triage_bucket": "review",
+        "asset": {
+          "service": "kyc",
+          "source": "fixtures/demo_logs.ndjson:2",
+          "asset_key": "kyc|fixtures/demo_logs.ndjson",
+          "asset_summary": "kyc"
+        },
+        "asset_key": "kyc|fixtures/demo_logs.ndjson",
+        "asset_summary": "kyc",
+        "validation": [
+          {
+            "classification": "syntactically_valid",
+            "provider_family": "generic",
+            "entity_type": "PERSON",
+            "evidence": [
+              "The value matched the expected provider-specific format."
+            ],
+            "confidence": "medium",
+            "provider_check_run": false,
+            "supporting_entity_types": []
+          }
+        ],
+        "timeline": {
+          "first_seen": "2026-03-18T10:01:00Z",
+          "last_seen": "2026-03-18T10:01:00Z",
+          "seen_count": 2,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "spread_assets": [
+            "kyc"
+          ],
+          "repeated_hashes": [
+            "24634b826f71"
+          ]
+        },
+        "cluster_id": "entity_detection|PERSON|24634b826f71|kyc|fixtures/demo_logs.ndjson",
+        "cluster": {
+          "cluster_id": "entity_detection|PERSON|24634b826f71|kyc|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P4",
+          "severity": "medium",
+          "member_finding_ids": [
+            "cafee46844510770:PERSON:72"
+          ],
+          "entity_hashes": [
+            "24634b826f71"
+          ],
+          "assets": [
+            "kyc"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:01:00Z",
+            "last_seen": "2026-03-18T10:01:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:2"
+            ],
+            "spread_assets": [
+              "kyc"
+            ],
+            "repeated_hashes": [
+              "24634b826f71"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "PERSON",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        }
+      },
+      "entities": [
+        {
+          "entity_type": "PERSON",
+          "start": 72,
+          "end": 85,
+          "score": 0.7,
+          "value_hash": "24634b826f719cd4510beb846f43796f9af5c4ca794d83f260ea08785c577a3e",
+          "masked_preview": "boarded | full_name=***********le | ssn=*********89 |",
+          "field_name": "full_name",
+          "detection_source": "field-heuristic",
+          "is_masked": false,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cafee46844510770:US_SSN:92",
+      "record_id": "cafee46844510770",
+      "type": "entity_detection",
+      "severity": "critical",
+      "source": "fixtures/demo_logs.ndjson:2",
+      "safe_summary": "US_SSN detected in fixtures/demo_logs.ndjson:2.",
+      "context": {
+        "entity_type": "US_SSN",
+        "record_timestamp": "2026-03-18T10:01:00Z",
+        "policy_tags": [],
+        "risk_reasons": [],
+        "remediation": [
+          "Remove the secret from logs and add or fix masking/redaction controls."
+        ],
+        "blast_radius": "application",
+        "exploitability_priority": "P2",
+        "exploitability_score": 85,
+        "triage_bucket": "urgent",
+        "asset": {
+          "service": "kyc",
+          "source": "fixtures/demo_logs.ndjson:2",
+          "asset_key": "kyc|fixtures/demo_logs.ndjson",
+          "asset_summary": "kyc"
+        },
+        "asset_key": "kyc|fixtures/demo_logs.ndjson",
+        "asset_summary": "kyc",
+        "validation": [
+          {
+            "classification": "syntactically_valid",
+            "provider_family": "generic",
+            "entity_type": "US_SSN",
+            "evidence": [
+              "The value matched the expected provider-specific format."
+            ],
+            "confidence": "medium",
+            "provider_check_run": false,
+            "supporting_entity_types": []
+          }
+        ],
+        "timeline": {
+          "first_seen": "2026-03-18T10:01:00Z",
+          "last_seen": "2026-03-18T10:01:00Z",
+          "seen_count": 2,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "spread_assets": [
+            "kyc"
+          ],
+          "repeated_hashes": [
+            "96e2e47419fb"
+          ]
+        },
+        "cluster_id": "entity_detection|US_SSN|96e2e47419fb|kyc|fixtures/demo_logs.ndjson",
+        "cluster": {
+          "cluster_id": "entity_detection|US_SSN|96e2e47419fb|kyc|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P2",
+          "severity": "critical",
+          "member_finding_ids": [
+            "cafee46844510770:US_SSN:92"
+          ],
+          "entity_hashes": [
+            "96e2e47419fb"
+          ],
+          "assets": [
+            "kyc"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:01:00Z",
+            "last_seen": "2026-03-18T10:01:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:2"
+            ],
+            "spread_assets": [
+              "kyc"
+            ],
+            "repeated_hashes": [
+              "96e2e47419fb"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "US_SSN",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        }
+      },
+      "entities": [
+        {
+          "entity_type": "US_SSN",
+          "start": 92,
+          "end": 103,
+          "score": 0.9,
+          "value_hash": "96e2e47419fb01a57a3f72fe57b60a9a7368147f2c3cd1273a9c2712cab99012",
+          "masked_preview": "Alice Example | ssn=*********89 | dob=********03 | ",
+          "field_name": null,
+          "detection_source": "regex",
+          "is_masked": false,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cafee46844510770:DATE_OF_BIRTH:110",
+      "record_id": "cafee46844510770",
+      "type": "entity_detection",
+      "severity": "medium",
+      "source": "fixtures/demo_logs.ndjson:2",
+      "safe_summary": "DATE_OF_BIRTH detected in fixtures/demo_logs.ndjson:2.",
+      "context": {
+        "entity_type": "DATE_OF_BIRTH",
+        "record_timestamp": "2026-03-18T10:01:00Z",
+        "policy_tags": [],
+        "risk_reasons": [],
+        "remediation": [
+          "Remove the secret from logs and add or fix masking/redaction controls."
+        ],
+        "blast_radius": "application",
+        "exploitability_priority": "P4",
+        "exploitability_score": 48,
+        "triage_bucket": "review",
+        "asset": {
+          "service": "kyc",
+          "source": "fixtures/demo_logs.ndjson:2",
+          "asset_key": "kyc|fixtures/demo_logs.ndjson",
+          "asset_summary": "kyc"
+        },
+        "asset_key": "kyc|fixtures/demo_logs.ndjson",
+        "asset_summary": "kyc",
+        "validation": [
+          {
+            "classification": "invalid_or_rejected",
+            "provider_family": "generic",
+            "entity_type": "DATE_OF_BIRTH",
+            "evidence": [
+              "The value did not match the expected provider-specific format."
+            ],
+            "confidence": "high",
+            "provider_check_run": false,
+            "supporting_entity_types": []
+          }
+        ],
+        "timeline": {
+          "first_seen": "2026-03-18T10:01:00Z",
+          "last_seen": "2026-03-18T10:01:00Z",
+          "seen_count": 1,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "spread_assets": [
+            "kyc"
+          ],
+          "repeated_hashes": [
+            "332adcf2c029"
+          ]
+        },
+        "cluster_id": "entity_detection|DATE_OF_BIRTH|332adcf2c029|kyc|fixtures/demo_logs.ndjson",
+        "cluster": {
+          "cluster_id": "entity_detection|DATE_OF_BIRTH|332adcf2c029|kyc|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P4",
+          "severity": "medium",
+          "member_finding_ids": [
+            "cafee46844510770:DATE_OF_BIRTH:110"
+          ],
+          "entity_hashes": [
+            "332adcf2c029"
+          ],
+          "assets": [
+            "kyc"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:01:00Z",
+            "last_seen": "2026-03-18T10:01:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:2"
+            ],
+            "spread_assets": [
+              "kyc"
+            ],
+            "repeated_hashes": [
+              "332adcf2c029"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "invalid_or_rejected",
+              "provider_family": "generic",
+              "entity_type": "DATE_OF_BIRTH",
+              "evidence": [
+                "The value did not match the expected provider-specific format."
+              ],
+              "confidence": "high",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        }
+      },
+      "entities": [
+        {
+          "entity_type": "DATE_OF_BIRTH",
+          "start": 110,
+          "end": 120,
+          "score": 0.65,
+          "value_hash": "332adcf2c029847c90e6e6a3066a17200f66241d610b0f03232590f496b7d41b",
+          "masked_preview": "n=*********89 | dob=********03 | service=kyc",
+          "field_name": null,
+          "detection_source": "regex",
+          "is_masked": false,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "cafee46844510770:identity-bundle",
+      "record_id": "cafee46844510770",
+      "type": "identity_bundle",
+      "severity": "critical",
+      "source": "fixtures/demo_logs.ndjson:2",
+      "safe_summary": "Identity bundle detected in a single log record.",
+      "context": {
+        "bundle_size": 2,
+        "record_timestamp": "2026-03-18T10:01:00Z",
+        "policy_tags": [],
+        "risk_reasons": [],
+        "remediation": [
+          "Remove the secret from logs and add or fix masking/redaction controls."
+        ],
+        "blast_radius": "application",
+        "exploitability_priority": "P2",
+        "exploitability_score": 93,
+        "triage_bucket": "immediate",
+        "asset": {
+          "service": "kyc",
+          "source": "fixtures/demo_logs.ndjson:2",
+          "asset_key": "kyc|fixtures/demo_logs.ndjson",
+          "asset_summary": "kyc"
+        },
+        "asset_key": "kyc|fixtures/demo_logs.ndjson",
+        "asset_summary": "kyc",
+        "validation": [
+          {
+            "classification": "syntactically_valid",
+            "provider_family": "generic",
+            "entity_type": "PERSON",
+            "evidence": [
+              "The value matched the expected provider-specific format."
+            ],
+            "confidence": "medium",
+            "provider_check_run": false,
+            "supporting_entity_types": [
+              "US_SSN"
+            ]
+          },
+          {
+            "classification": "syntactically_valid",
+            "provider_family": "generic",
+            "entity_type": "US_SSN",
+            "evidence": [
+              "The value matched the expected provider-specific format."
+            ],
+            "confidence": "medium",
+            "provider_check_run": false,
+            "supporting_entity_types": [
+              "PERSON"
+            ]
+          }
+        ],
+        "timeline": {
+          "first_seen": "2026-03-18T10:01:00Z",
+          "last_seen": "2026-03-18T10:01:00Z",
+          "seen_count": 2,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "spread_assets": [
+            "kyc"
+          ],
+          "repeated_hashes": [
+            "24634b826f71",
+            "96e2e47419fb"
+          ]
+        },
+        "cluster_id": "identity_bundle|PERSON,US_SSN|24634b826f71,96e2e47419fb|kyc|fixtures/demo_logs.ndjson",
+        "cluster": {
+          "cluster_id": "identity_bundle|PERSON,US_SSN|24634b826f71,96e2e47419fb|kyc|fixtures/demo_logs.ndjson",
+          "title": "Identity Bundle",
+          "priority": "P2",
+          "severity": "critical",
+          "member_finding_ids": [
+            "cafee46844510770:identity-bundle"
+          ],
+          "entity_hashes": [
+            "24634b826f71",
+            "96e2e47419fb"
+          ],
+          "assets": [
+            "kyc"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:2"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:01:00Z",
+            "last_seen": "2026-03-18T10:01:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:2"
+            ],
+            "spread_assets": [
+              "kyc"
+            ],
+            "repeated_hashes": [
+              "24634b826f71",
+              "96e2e47419fb"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "PERSON",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": [
+                "US_SSN"
+              ]
+            },
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "US_SSN",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": [
+                "PERSON"
+              ]
+            }
+          ],
+          "finding_type": "identity_bundle",
+          "seen_count": 1
+        }
+      },
+      "entities": [
+        {
+          "entity_type": "PERSON",
+          "start": 72,
+          "end": 85,
+          "score": 0.7,
+          "value_hash": "24634b826f719cd4510beb846f43796f9af5c4ca794d83f260ea08785c577a3e",
+          "masked_preview": "boarded | full_name=***********le | ssn=*********89 |",
+          "field_name": "full_name",
+          "detection_source": "field-heuristic",
+          "is_masked": false,
+          "tags": []
+        },
+        {
+          "entity_type": "US_SSN",
+          "start": 92,
+          "end": 103,
+          "score": 0.9,
+          "value_hash": "96e2e47419fb01a57a3f72fe57b60a9a7368147f2c3cd1273a9c2712cab99012",
+          "masked_preview": "Alice Example | ssn=*********89 | dob=********03 | ",
+          "field_name": null,
+          "detection_source": "regex",
+          "is_masked": false,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "9664bc05436d5990:IBAN_CODE:58",
+      "record_id": "9664bc05436d5990",
+      "type": "entity_detection",
+      "severity": "medium",
+      "source": "fixtures/demo_logs.ndjson:3",
+      "safe_summary": "IBAN_CODE detected in fixtures/demo_logs.ndjson:3.",
+      "context": {
+        "entity_type": "IBAN_CODE",
+        "record_timestamp": "2026-03-18T10:02:00Z",
+        "policy_tags": [],
+        "risk_reasons": [],
+        "remediation": [
+          "Remove the secret from logs and add or fix masking/redaction controls."
+        ],
+        "blast_radius": "application",
+        "exploitability_priority": "P4",
+        "exploitability_score": 48,
+        "triage_bucket": "review",
+        "asset": {
+          "service": "payments",
+          "source": "fixtures/demo_logs.ndjson:3",
+          "asset_key": "payments|fixtures/demo_logs.ndjson",
+          "asset_summary": "payments"
+        },
+        "asset_key": "payments|fixtures/demo_logs.ndjson",
+        "asset_summary": "payments",
+        "validation": [
+          {
+            "classification": "syntactically_valid",
+            "provider_family": "generic",
+            "entity_type": "IBAN_CODE",
+            "evidence": [
+              "The value matched the expected provider-specific format."
+            ],
+            "confidence": "medium",
+            "provider_check_run": false,
+            "supporting_entity_types": []
+          }
+        ],
+        "timeline": {
+          "first_seen": "2026-03-18T10:02:00Z",
+          "last_seen": "2026-03-18T10:02:00Z",
+          "seen_count": 2,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:3"
+          ],
+          "spread_assets": [
+            "payments"
+          ],
+          "repeated_hashes": [
+            "b0a3d7a59cfb"
+          ]
+        },
+        "cluster_id": "entity_detection|IBAN_CODE|b0a3d7a59cfb|payments|fixtures/demo_logs.ndjson",
+        "cluster": {
+          "cluster_id": "entity_detection|IBAN_CODE|b0a3d7a59cfb|payments|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P4",
+          "severity": "medium",
+          "member_finding_ids": [
+            "9664bc05436d5990:IBAN_CODE:58"
+          ],
+          "entity_hashes": [
+            "b0a3d7a59cfb"
+          ],
+          "assets": [
+            "payments"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:3"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:02:00Z",
+            "last_seen": "2026-03-18T10:02:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:3"
+            ],
+            "spread_assets": [
+              "payments"
+            ],
+            "repeated_hashes": [
+              "b0a3d7a59cfb"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "IBAN_CODE",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        }
+      },
+      "entities": [
+        {
+          "entity_type": "IBAN_CODE",
+          "start": 58,
+          "end": 80,
+          "score": 0.9,
+          "value_hash": "b0a3d7a59cfbc314ce362b9ee50666387fea733d63192bc3f20cfc49c3c9a59e",
+          "masked_preview": "ge=beneficiary_iban=********************00 masked=****3000 | s",
+          "field_name": null,
+          "detection_source": "regex",
+          "is_masked": false,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "9664bc05436d5990:masking:IBAN_CODE:3000",
+      "record_id": "9664bc05436d5990",
+      "type": "masking_failure",
+      "severity": "critical",
+      "source": "fixtures/demo_logs.ndjson:3",
+      "safe_summary": "Masked and unmasked IBAN_CODE variants appear together in one record.",
+      "context": {
+        "matched_tail": "3000",
+        "record_timestamp": "2026-03-18T10:02:00Z",
+        "policy_tags": [],
+        "risk_reasons": [],
+        "remediation": [
+          "Remove the secret from logs and add or fix masking/redaction controls."
+        ],
+        "blast_radius": "application",
+        "exploitability_priority": "P2",
+        "exploitability_score": 91,
+        "triage_bucket": "immediate",
+        "asset": {
+          "service": "payments",
+          "source": "fixtures/demo_logs.ndjson:3",
+          "asset_key": "payments|fixtures/demo_logs.ndjson",
+          "asset_summary": "payments"
+        },
+        "asset_key": "payments|fixtures/demo_logs.ndjson",
+        "asset_summary": "payments",
+        "validation": [
+          {
+            "classification": "syntactically_valid",
+            "provider_family": "generic",
+            "entity_type": "IBAN_CODE",
+            "evidence": [
+              "The value matched the expected provider-specific format."
+            ],
+            "confidence": "medium",
+            "provider_check_run": false,
+            "supporting_entity_types": []
+          }
+        ],
+        "timeline": {
+          "first_seen": "2026-03-18T10:02:00Z",
+          "last_seen": "2026-03-18T10:02:00Z",
+          "seen_count": 2,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:3"
+          ],
+          "spread_assets": [
+            "payments"
+          ],
+          "repeated_hashes": [
+            "b0a3d7a59cfb"
+          ]
+        },
+        "cluster_id": "masking_failure|IBAN_CODE|b0a3d7a59cfb|payments|fixtures/demo_logs.ndjson",
+        "cluster": {
+          "cluster_id": "masking_failure|IBAN_CODE|b0a3d7a59cfb|payments|fixtures/demo_logs.ndjson",
+          "title": "Masking Failure",
+          "priority": "P2",
+          "severity": "critical",
+          "member_finding_ids": [
+            "9664bc05436d5990:masking:IBAN_CODE:3000"
+          ],
+          "entity_hashes": [
+            "b0a3d7a59cfb"
+          ],
+          "assets": [
+            "payments"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:3"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:02:00Z",
+            "last_seen": "2026-03-18T10:02:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:3"
+            ],
+            "spread_assets": [
+              "payments"
+            ],
+            "repeated_hashes": [
+              "b0a3d7a59cfb"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "IBAN_CODE",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "masking_failure",
+          "seen_count": 1
+        }
+      },
+      "entities": [
+        {
+          "entity_type": "IBAN_CODE",
+          "start": 58,
+          "end": 80,
+          "score": 0.9,
+          "value_hash": "b0a3d7a59cfbc314ce362b9ee50666387fea733d63192bc3f20cfc49c3c9a59e",
+          "masked_preview": "ge=beneficiary_iban=********************00 masked=****3000 | s",
+          "field_name": null,
+          "detection_source": "regex",
+          "is_masked": false,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "41b8d00f170f2d73:API_KEY:41",
+      "record_id": "41b8d00f170f2d73",
+      "type": "entity_detection",
+      "severity": "low",
+      "source": "fixtures/demo_logs.ndjson:4",
+      "safe_summary": "API_KEY detected in fixtures/demo_logs.ndjson:4.",
+      "context": {
+        "entity_type": "API_KEY",
+        "record_timestamp": "2026-03-18T10:03:00Z",
+        "policy_tags": [
+          "generic",
+          "secret"
+        ],
+        "risk_reasons": [],
+        "remediation": [
+          "Remove the secret from logs and add or fix masking/redaction controls."
+        ],
+        "blast_radius": "application",
+        "exploitability_priority": "P2",
+        "exploitability_score": 25,
+        "triage_bucket": "backlog",
+        "asset": {
+          "service": "api",
+          "source": "fixtures/demo_logs.ndjson:4",
+          "asset_key": "api|fixtures/demo_logs.ndjson",
+          "asset_summary": "api"
+        },
+        "asset_key": "api|fixtures/demo_logs.ndjson",
+        "asset_summary": "api",
+        "validation": [
+          {
+            "classification": "syntactically_valid",
+            "provider_family": "generic",
+            "entity_type": "API_KEY",
+            "evidence": [
+              "The value matched the expected provider-specific format."
+            ],
+            "confidence": "medium",
+            "provider_check_run": false,
+            "supporting_entity_types": []
+          }
+        ],
+        "timeline": {
+          "first_seen": "2026-03-18T10:03:00Z",
+          "last_seen": "2026-03-18T10:03:00Z",
+          "seen_count": 2,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:4"
+          ],
+          "spread_assets": [
+            "api"
+          ],
+          "repeated_hashes": [
+            "3df06cc1eca3"
+          ]
+        },
+        "cluster_id": "entity_detection|API_KEY|3df06cc1eca3|api|fixtures/demo_logs.ndjson",
+        "cluster": {
+          "cluster_id": "entity_detection|API_KEY|3df06cc1eca3|api|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P2",
+          "severity": "low",
+          "member_finding_ids": [
+            "41b8d00f170f2d73:API_KEY:41"
+          ],
+          "entity_hashes": [
+            "3df06cc1eca3"
+          ],
+          "assets": [
+            "api"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:4"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:03:00Z",
+            "last_seen": "2026-03-18T10:03:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:4"
+            ],
+            "spread_assets": [
+              "api"
+            ],
+            "repeated_hashes": [
+              "3df06cc1eca3"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "API_KEY",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        }
+      },
+      "entities": [
+        {
+          "entity_type": "API_KEY",
+          "start": 41,
+          "end": 76,
+          "score": 0.9,
+          "value_hash": "3df06cc1eca320ddc31d01de4107e71a561228e091407217e3a9be94a601b721",
+          "masked_preview": "10:03:00Z | message=*********************************89 email=owner@example",
+          "field_name": null,
+          "detection_source": "regex",
+          "is_masked": false,
+          "tags": [
+            "secret",
+            "generic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41b8d00f170f2d73:EMAIL_ADDRESS:83",
+      "record_id": "41b8d00f170f2d73",
+      "type": "entity_detection",
+      "severity": "medium",
+      "source": "fixtures/demo_logs.ndjson:4",
+      "safe_summary": "EMAIL_ADDRESS detected in fixtures/demo_logs.ndjson:4.",
+      "context": {
+        "entity_type": "EMAIL_ADDRESS",
+        "record_timestamp": "2026-03-18T10:03:00Z",
+        "policy_tags": [],
+        "risk_reasons": [],
+        "remediation": [
+          "Remove the secret from logs and add or fix masking/redaction controls."
+        ],
+        "blast_radius": "application",
+        "exploitability_priority": "P4",
+        "exploitability_score": 48,
+        "triage_bucket": "review",
+        "asset": {
+          "service": "api",
+          "source": "fixtures/demo_logs.ndjson:4",
+          "asset_key": "api|fixtures/demo_logs.ndjson",
+          "asset_summary": "api"
+        },
+        "asset_key": "api|fixtures/demo_logs.ndjson",
+        "asset_summary": "api",
+        "validation": [
+          {
+            "classification": "syntactically_valid",
+            "provider_family": "generic",
+            "entity_type": "EMAIL_ADDRESS",
+            "evidence": [
+              "The value matched the expected provider-specific format."
+            ],
+            "confidence": "medium",
+            "provider_check_run": false,
+            "supporting_entity_types": []
+          }
+        ],
+        "timeline": {
+          "first_seen": "2026-03-18T10:03:00Z",
+          "last_seen": "2026-03-18T10:03:00Z",
+          "seen_count": 2,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:4"
+          ],
+          "spread_assets": [
+            "api"
+          ],
+          "repeated_hashes": [
+            "3eeac6be194b"
+          ]
+        },
+        "cluster_id": "entity_detection|EMAIL_ADDRESS|3eeac6be194b|api|fixtures/demo_logs.ndjson",
+        "cluster": {
+          "cluster_id": "entity_detection|EMAIL_ADDRESS|3eeac6be194b|api|fixtures/demo_logs.ndjson",
+          "title": "Entity Detection",
+          "priority": "P4",
+          "severity": "medium",
+          "member_finding_ids": [
+            "41b8d00f170f2d73:EMAIL_ADDRESS:83"
+          ],
+          "entity_hashes": [
+            "3eeac6be194b"
+          ],
+          "assets": [
+            "api"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:4"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:03:00Z",
+            "last_seen": "2026-03-18T10:03:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:4"
+            ],
+            "spread_assets": [
+              "api"
+            ],
+            "repeated_hashes": [
+              "3eeac6be194b"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "EMAIL_ADDRESS",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": []
+            }
+          ],
+          "finding_type": "entity_detection",
+          "seen_count": 1
+        }
+      },
+      "entities": [
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 83,
+          "end": 101,
+          "score": 0.75,
+          "value_hash": "3eeac6be194be61435523ea9f3623cbbb2e77da60841d1947150c0aadf14449c",
+          "masked_preview": "CRET123456789 email=****************st | service=api",
+          "field_name": null,
+          "detection_source": "regex",
+          "is_masked": false,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "41b8d00f170f2d73:secret-pii",
+      "record_id": "41b8d00f170f2d73",
+      "type": "secret_pii_overlap",
+      "severity": "critical",
+      "source": "fixtures/demo_logs.ndjson:4",
+      "safe_summary": "Secret and PII detected together in one record.",
+      "context": {
+        "entity_types": [
+          "API_KEY",
+          "EMAIL_ADDRESS"
+        ],
+        "record_timestamp": "2026-03-18T10:03:00Z",
+        "policy_tags": [
+          "generic",
+          "secret"
+        ],
+        "risk_reasons": [
+          "A secret and personal data appear together, raising account takeover and privacy risk."
+        ],
+        "remediation": [
+          "Rotate the exposed credential or token immediately and invalidate active sessions."
+        ],
+        "blast_radius": "application",
+        "exploitability_priority": "P2",
+        "exploitability_score": 95,
+        "triage_bucket": "immediate",
+        "asset": {
+          "service": "api",
+          "source": "fixtures/demo_logs.ndjson:4",
+          "asset_key": "api|fixtures/demo_logs.ndjson",
+          "asset_summary": "api"
+        },
+        "asset_key": "api|fixtures/demo_logs.ndjson",
+        "asset_summary": "api",
+        "validation": [
+          {
+            "classification": "syntactically_valid",
+            "provider_family": "generic",
+            "entity_type": "API_KEY",
+            "evidence": [
+              "The value matched the expected provider-specific format."
+            ],
+            "confidence": "medium",
+            "provider_check_run": false,
+            "supporting_entity_types": [
+              "EMAIL_ADDRESS"
+            ]
+          },
+          {
+            "classification": "syntactically_valid",
+            "provider_family": "generic",
+            "entity_type": "EMAIL_ADDRESS",
+            "evidence": [
+              "The value matched the expected provider-specific format."
+            ],
+            "confidence": "medium",
+            "provider_check_run": false,
+            "supporting_entity_types": [
+              "API_KEY"
+            ]
+          }
+        ],
+        "timeline": {
+          "first_seen": "2026-03-18T10:03:00Z",
+          "last_seen": "2026-03-18T10:03:00Z",
+          "seen_count": 2,
+          "source_count": 1,
+          "asset_count": 1,
+          "spread_sources": [
+            "fixtures/demo_logs.ndjson:4"
+          ],
+          "spread_assets": [
+            "api"
+          ],
+          "repeated_hashes": [
+            "3df06cc1eca3",
+            "3eeac6be194b"
+          ]
+        },
+        "cluster_id": "secret_pii_overlap|API_KEY,EMAIL_ADDRESS|3df06cc1eca3,3eeac6be194b|api|fixtures/demo_logs.ndjson",
+        "cluster": {
+          "cluster_id": "secret_pii_overlap|API_KEY,EMAIL_ADDRESS|3df06cc1eca3,3eeac6be194b|api|fixtures/demo_logs.ndjson",
+          "title": "Secret Pii Overlap",
+          "priority": "P2",
+          "severity": "critical",
+          "member_finding_ids": [
+            "41b8d00f170f2d73:secret-pii"
+          ],
+          "entity_hashes": [
+            "3df06cc1eca3",
+            "3eeac6be194b"
+          ],
+          "assets": [
+            "api"
+          ],
+          "sources": [
+            "fixtures/demo_logs.ndjson:4"
+          ],
+          "timeline": {
+            "first_seen": "2026-03-18T10:03:00Z",
+            "last_seen": "2026-03-18T10:03:00Z",
+            "seen_count": 1,
+            "source_count": 1,
+            "asset_count": 1,
+            "spread_sources": [
+              "fixtures/demo_logs.ndjson:4"
+            ],
+            "spread_assets": [
+              "api"
+            ],
+            "repeated_hashes": [
+              "3df06cc1eca3",
+              "3eeac6be194b"
+            ]
+          },
+          "validation": [
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "API_KEY",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": [
+                "EMAIL_ADDRESS"
+              ]
+            },
+            {
+              "classification": "syntactically_valid",
+              "provider_family": "generic",
+              "entity_type": "EMAIL_ADDRESS",
+              "evidence": [
+                "The value matched the expected provider-specific format."
+              ],
+              "confidence": "medium",
+              "provider_check_run": false,
+              "supporting_entity_types": [
+                "API_KEY"
+              ]
+            }
+          ],
+          "finding_type": "secret_pii_overlap",
+          "seen_count": 1
+        }
+      },
+      "entities": [
+        {
+          "entity_type": "API_KEY",
+          "start": 41,
+          "end": 76,
+          "score": 0.9,
+          "value_hash": "3df06cc1eca320ddc31d01de4107e71a561228e091407217e3a9be94a601b721",
+          "masked_preview": "10:03:00Z | message=*********************************89 email=owner@example",
+          "field_name": null,
+          "detection_source": "regex",
+          "is_masked": false,
+          "tags": [
+            "secret",
+            "generic"
+          ]
+        },
+        {
+          "entity_type": "EMAIL_ADDRESS",
+          "start": 83,
+          "end": 101,
+          "score": 0.75,
+          "value_hash": "3eeac6be194be61435523ea9f3623cbbb2e77da60841d1947150c0aadf14449c",
+          "masked_preview": "CRET123456789 email=****************st | service=api",
+          "field_name": null,
+          "detection_source": "regex",
+          "is_masked": false,
+          "tags": []
+        }
+      ]
+    }
+  ]
+}
