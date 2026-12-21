@@ -22,6 +22,11 @@ from pii_leak_hunter.sources.zendesk import ZendeskSource
 
 
 def build_source(target: str) -> BaseSource:
+    # A Windows drive letter is parsed by urlparse as a URI scheme (for
+    # example, ``C:\\logs`` becomes scheme ``c``). Resolve existing local
+    # paths before interpreting the target as a URI.
+    if Path(target).exists():
+        return FilesystemSource(target)
     parsed = urlparse(target)
     if parsed.scheme == "file":
         return FilesystemSource(_file_uri_to_path(target))
@@ -53,14 +58,14 @@ def build_source(target: str) -> BaseSource:
         return ZendeskSource(target)
     if parsed.scheme == "snowflake":
         return SnowflakeSource(target)
-    if parsed.scheme == "" and Path(target).exists():
-        return FilesystemSource(target)
     raise ValueError(f"Unsupported scan target: {target}")
 
 
 def is_target_source(target: str | None) -> bool:
     if not target:
         return False
+    if Path(target).exists():
+        return True
     parsed = urlparse(target)
     if parsed.scheme in {
         "file",
@@ -85,7 +90,7 @@ def is_target_source(target: str | None) -> bool:
         "snowflake",
     }:
         return True
-    return parsed.scheme == "" and Path(target).exists()
+    return parsed.scheme == ""
 
 
 def _file_uri_to_path(uri: str) -> str:

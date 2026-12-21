@@ -354,7 +354,7 @@ def _load_scan_result(
 
 def _print_platform_header() -> None:
     typer.echo(f"{APP_NAME} v{__version__}")
-    typer.echo(f"Repo: {REPO_URL}")
+    typer.echo(f"Repo: {REPO_URL or 'not configured'}")
     typer.echo(f"Hunt diff signatures: {DIFF_SIGNATURE_FAMILY_COUNT} families")
     typer.echo("")
 
