@@ -246,8 +246,8 @@ def test_github_source_scans_issues_comments_and_review_comments() -> None:
                         "number": 7,
                         "title": "Credential in issue",
                         "body": "AKIAABCDEFGHIJKLMNOP",
-                        "pull_request": {"url": "https://api.github.com/repos/openai/demo/pulls/7"},
-                        "comments_url": "https://api.github.com/repos/openai/demo/issues/7/comments",
+                        "pull_request": {"url": "https://api.github.com/repos/example/demo/pulls/7"},
+                        "comments_url": "https://api.github.com/repos/example/demo/issues/7/comments",
                         "updated_at": "2026-04-01T13:00:00Z",
                     }
                 ],
